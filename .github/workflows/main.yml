@@ -26,6 +26,7 @@ jobs:
 
     - name: Upload SBOM Artifact
       uses: actions/upload-artifact@v4
+      on: workflow-dispatch
       with:
         name: sbom-report
         path: spdx.json
