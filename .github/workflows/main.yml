@@ -1,6 +1,7 @@
 name: Generate SBOM Report with Syft
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - master
@@ -11,7 +12,6 @@ on:
 jobs:
   generate-sbom:
     runs-on: ubuntu-latest
-    on: workflow_dispatch
     
     steps:
     - name: Checkout Repository
